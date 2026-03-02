@@ -13,6 +13,16 @@ class Tarefa{
         const card = document.createElement('div') as HTMLDivElement;
         card.innerHTML = `<strong>${this.titulo}</strong><br>${this.descricao} <br>Tarefa criada em: ${this.data.toLocaleString()}`;
         card.classList.add("tarefa-card");
+
+        const checar = document.createElement('input') as HTMLInputElement;
+        checar.type = "checkbox";
+
+        card.appendChild(checar);
+
+        checar.addEventListener('click', () =>{
+            card.classList.toggle("concluido");
+        })
+
         return card;
     }
 }
