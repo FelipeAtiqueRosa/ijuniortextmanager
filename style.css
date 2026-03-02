@@ -6,15 +6,22 @@
 body {
     height: 100vh;
     margin: 0;
+
+    display: flex;
+    justify-content: center;
+
+    background-color: rgb(100, 216, 236);
+
+}
+
+.container {
+    width: 100%;
+    max-width: 800px;
 }
 
 header {
     display: flex;
     justify-content: center;
-
-    background-color: rgb(100, 216, 236);
-    padding: 25px;
-
 
     font-size: 30px;
 }
@@ -26,6 +33,9 @@ header {
 
     border: 3px solid black;
     padding: 20px;
+    margin-bottom: 20px;
+
+    background-color: white;
 }
 
 #tituloDeCriarTarefa {
@@ -35,6 +45,32 @@ header {
 
 #inputCriarTarefa {
     display: flex;
-    justify-content: center;
+    flex-direction: column;
+    align-items: center;
     gap: 15px;
+
+    width: 100%;
+}
+
+input {
+    width: 100%;
+    padding: 25px;
+    border-radius: 25px;
+}
+
+.displayTarefas {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+
+}
+
+.tarefa-card {
+    border: 2px solid black;
+    border-radius: 15px;
+    background-color: white;
+    padding: 25px;
+
+    max-width: 100%;
 }

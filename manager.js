@@ -5,8 +5,9 @@ var Tarefa = /** @class */ (function () {
         this.descricao = descricao;
     }
     Tarefa.prototype.renderizar = function () {
-        var card = document.createElement('p');
-        card.innerHTML = "<strong>".concat(this.titulo, "</strong><br>").concat(this.descricao, " <br>Tarefa criada em: ").concat(this.data);
+        var card = document.createElement('div');
+        card.innerHTML = "<strong>".concat(this.titulo, "</strong><br>").concat(this.descricao, " <br>Tarefa criada em: ").concat(this.data.toLocaleString());
+        card.classList.add("tarefa-card");
         return card;
     };
     return Tarefa;

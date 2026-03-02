@@ -10,9 +10,9 @@ class Tarefa{
     }
 
     renderizar(){
-        const card = document.createElement('p') as HTMLParagraphElement;
-        card.innerHTML = `<strong>${this.titulo}</strong><br>${this.descricao} <br>Tarefa criada em: ${this.data}`;
-
+        const card = document.createElement('div') as HTMLDivElement;
+        card.innerHTML = `<strong>${this.titulo}</strong><br>${this.descricao} <br>Tarefa criada em: ${this.data.toLocaleString()}`;
+        card.classList.add("tarefa-card");
         return card;
     }
 }
